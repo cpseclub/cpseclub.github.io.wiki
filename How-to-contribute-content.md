@@ -1,0 +1,1 @@
+If you have content that you would like added to the website, you can create a new "branch" that has the title of your content, a description, and the content you wish to add.
